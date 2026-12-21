@@ -1,46 +1,42 @@
+# Tomas Schmidt
+
 <div align="center">
-  
-# **Tomas Schmidt**
 
 [![Instagram](https://img.shields.io/badge/Instagram-@tomas.schm-E4405F?logo=instagram&logoColor=white)](https://instagram.com/tomas.schm)
 [![X](https://img.shields.io/badge/X-@User_991_-000000?logo=x&logoColor=white)](https://x.com/User_991_)
-[![Roblox](https://img.shields.io/badge/Roblox-Tomber-red?logo=roblox)](https://www.roblox.com/users/168664559/profile)
+[![Roblox](https://img.shields.io/badge/Roblox-Perfil-red?logo=roblox)](https://www.roblox.com/users/168664559/profile)
+
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
-Desarrollador independiente con interés en **software, juegos y tecnología aplicada**.  
-Actualmente me encuentro construyendo proyectos que combinan programación, creatividad  
-y diseño de experiencias digitales.
+## Sobre mí
 
-- 💻 Manejo de **Python** y **Lua**: automatización, bots y desarrollo de juegos.  
-- 🎮 Desarrollo activo en **Roblox**, creando sistemas, mecánicas y experiencias sociales.  
-- 🔧 Formación en **reparación de celulares** y conocimientos básicos de hardware.  
----
+Desarrollador independiente interesado en la programación, los videojuegos y la tecnología. Me gusta experimentar, crear proyectos propios y aprender nuevas herramientas.
 
-## 🚀 Proyectos en los que trabajo
-- 🕹️ **Experiencias en Roblox**  
-  Desarrollo de sistemas, progresión, lógica del juego y diseño de experiencia del usuario.
+- 💻 **Python y Lua:** programación y desarrollo de juegos.
+- 🎮 **Desarrollo de videojuegos:** creación de sistemas y mecánicas.
+- 🔧 **Hardware:** formación en reparación de celulares.
 
-- 🤖 **Bots para Discord**  
-  Automatización de tareas, comandos personalizados y pequeños sistemas interactivos.
+## Proyectos
 
-- 🌐 **Aplicaciones web pequeñas**  
-  Experimentando con **Flask**, HTML y CSS para profundizar en backend y frontend.
+- 🎮 **Juegos:** experimentos y proyectos en Roblox, Godot y PICO-8.
+- 🤖 **Bots:** pequeños proyectos de automatización con Python.
+- 🌐 **Aplicaciones web:** desarrollo con Flask, HTML y CSS.
 
----
+## Actualmente aprendiendo
 
-## 📚 En aprendizaje continuo
-- Patrones de diseño y buenas prácticas en arquitectura.
-- Fundamentos de ciberseguridad.
-- Mecánicas de juego más profundas y sistemas escalables.
-- Desarrollo web (frontend + backend).
+- Arquitectura y buenas prácticas de programación.
+- Desarrollo de software y aplicaciones web.
+- Ciberseguridad.
+- Diseño y desarrollo de videojuegos.
 
 ---
 
 <div align="center">
-  <em>991</em>
+
+*991*
+
 </div>
 
 ![](./game.gif)
