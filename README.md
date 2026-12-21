@@ -1,6 +1,6 @@
 <div align="center">
 
-# ** Tomas Schmidt **
+# Tomas Schmidt
 
 [![Instagram](https://img.shields.io/badge/Instagram-@tomas.schm-E4405F?logo=instagram&logoColor=white)](https://instagram.com/tomas.schm)
 [![X](https://img.shields.io/badge/X-@User_991_-000000?logo=x&logoColor=white)](https://x.com/User_991_)
